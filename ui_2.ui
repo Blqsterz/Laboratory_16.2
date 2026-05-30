@@ -1,0 +1,249 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Form</class>
+ <widget class="QWidget" name="Form">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>840</width>
+    <height>640</height>
+   </rect>
+  </property>
+  <property name="maximumSize">
+   <size>
+    <width>840</width>
+    <height>640</height>
+   </size>
+  </property>
+  <property name="windowTitle">
+   <string>Form</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">
+QWidget {
+    background: rgba(20, 22, 30, 0.88);
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+
+QWidget#title_bar {
+    background: transparent;
+    border: none;
+}
+QLabel#title {
+    color: #e2e8f0;
+    font-size: 14px;
+    font-weight: 600;
+    padding-left: 8px;
+}
+QPushButton#btn_min, QPushButton#btn_close {
+    background: transparent;
+    border: none;
+    color: #94a3b8;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    padding: 0 6px;
+}
+QPushButton#btn_min:hover, QPushButton#btn_close:hover {
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+}
+QPushButton#btn_close:hover {
+    background: rgba(239, 68, 68, 0.25);
+    color: #f87171;
+}
+
+
+QListWidget#sidebar {
+    background: rgba(0, 0, 0, 0.15);
+    border: none;
+    border-radius: 12px;
+    padding: 6px;
+    color: #cbd5e1;
+    font-size: 13px;
+    outline: none;
+}
+QListWidget#sidebar::item {
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: transparent;
+    margin-bottom: 2px;
+}
+QListWidget#sidebar::item:selected {
+    background: rgba(99, 102, 241, 0.35);
+    color: #ffffff;
+}
+QListWidget#sidebar::item:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+
+QFrame#frame {
+    background: rgba(255, 255, 255, 0.08);
+    border: none;
+    margin: 4px 0;
+}
+
+
+QWidget#editor_box {
+    background: transparent;
+    border: none;
+}
+QLineEdit#title_input, QTextEdit#editor {
+    background: rgba(0, 0, 0, 0.12);
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    color: #e2e8f0;
+    font-family: &quot;Segoe UI&quot;, &quot;Roboto&quot;, sans-serif;
+    font-size: 14px;
+    selection-background-color: rgba(99, 102, 241, 0.5);
+}
+QTextEdit#editor {
+    line-height: 1.5;
+}
+
+
+QPushButton#add_btn {
+    background: qlineargradient(x1:0, y1:0, x2:1, y2:0, stop:0 #6366f1, stop:1 #8b5cf6);
+    border: none;
+    border-radius: 10px;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 0;
+    margin-top: 6px;
+}
+QPushButton#add_btn:hover {
+    opacity: 0.9;
+}
+QPushButton#add_btn:pressed {
+    opacity: 0.75;
+}</string>
+  </property>
+  <layout class="QGridLayout" name="gridLayout">
+   <item row="0" column="0">
+    <layout class="QVBoxLayout" name="verticalLayout">
+     <item>
+      <widget class="QWidget" name="titlebar" native="true">
+       <property name="minimumSize">
+        <size>
+         <width>0</width>
+         <height>36</height>
+        </size>
+       </property>
+       <layout class="QHBoxLayout" name="horizontalLayout">
+        <item>
+         <widget class="QLabel" name="title">
+          <property name="text">
+           <string>Заметки</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btn_min">
+          <property name="maximumSize">
+           <size>
+            <width>28</width>
+            <height>24</height>
+           </size>
+          </property>
+          <property name="text">
+           <string>─</string>
+          </property>
+          <property name="flat">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btn_close">
+          <property name="maximumSize">
+           <size>
+            <width>28</width>
+            <height>24</height>
+           </size>
+          </property>
+          <property name="text">
+           <string>✕</string>
+          </property>
+          <property name="flat">
+           <bool>true</bool>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QWidget" name="main" native="true">
+       <layout class="QHBoxLayout" name="horizontalLayout_2">
+        <item>
+         <widget class="QListWidget" name="sidebar">
+          <property name="maximumSize">
+           <size>
+            <width>300</width>
+            <height>16777215</height>
+           </size>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QFrame" name="frame">
+          <property name="frameShape">
+           <enum>QFrame::VLine</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Raised</enum>
+          </property>
+          <property name="lineWidth">
+           <number>2</number>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QWidget" name="editor_box" native="true">
+          <layout class="QVBoxLayout" name="verticalLayout_2">
+           <item>
+            <widget class="QLineEdit" name="title_input">
+             <property name="text">
+              <string>Заголовок</string>
+             </property>
+            </widget>
+           </item>
+           <item>
+            <widget class="QTextEdit" name="editor">
+             <property name="placeholderText">
+              <string>Начните вводить текст...</string>
+             </property>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
+   </item>
+   <item row="1" column="0">
+    <widget class="QPushButton" name="add_btn">
+     <property name="minimumSize">
+      <size>
+       <width>0</width>
+       <height>40</height>
+      </size>
+     </property>
+     <property name="text">
+      <string>+ Новая заметка</string>
+     </property>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
